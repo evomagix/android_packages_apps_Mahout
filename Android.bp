@@ -1,0 +1,25 @@
+//
+// SPDX-FileCopyrightText: 2026 CustomOS
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app_import {
+    name: "Mahout",
+    apk: "prebuilt/app/Mahout/Mahout.apk",
+    default_dev_cert: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    required: [
+        "sysconfig_com.mob8n",
+    ],
+}
+
+prebuilt_etc {
+    name: "sysconfig_com.mob8n",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "prebuilt/etc/sysconfig/config-com.mob8n.xml",
+    filename_from_src: true,
+}
